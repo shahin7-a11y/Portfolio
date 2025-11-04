@@ -1,0 +1,129 @@
+.profile-card {
+  text-align: center;
+  padding: 50px 25px;
+  background-color: rgb(255, 255, 255);
+  height: auto;
+  width: 86%;
+box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  border-radius: 10px;
+  display: flex;
+}
+
+.profile-card-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    width: 100%;
+}
+
+.image-container {
+    width: 100%;
+    position: relative;
+    padding-top: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.image-container img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* z-index: 10000; */
+
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    position: relative;
+    bottom: 25px;
+    background-color: white;
+    padding: 10px 20px;
+    border-radius: 50px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.social-icons a {
+    color: #6a6a6a;
+    font-size: 1.2rem;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: #8a2be2;
+}
+
+.profile-card-right {
+    flex: 1.5;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.profile-card-right h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    line-height: 1.2;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.profile-card-right p {
+    font-size: 1rem;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.button-group {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    transition: all 0.3s;
+}
+
+.btn.primary {
+    /* background-color: #8a2be2;  */
+    color: #000000;
+    background: none;
+    border: 1px solid violet;
+}
+
+.btn.primary:hover {
+    background-color: #7b25d0;
+    color: white;
+    transition: .8s;
+    /* transform: translateY(-5px); */
+    transform: translateX(-5px);
+}
+
+.btn.secondary {
+    /* background-color: #fff; */
+    color: #000000;
+    border: 1px solid violet;
+    background: none;
+
+}
+
+.btn.secondary:hover {
+    background-color: #a64bf4;
+    color: white;
+    transform: translatex(-5px);
+}

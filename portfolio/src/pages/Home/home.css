@@ -1,0 +1,99 @@
+.home-big-container{
+    height: auto;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+   
+}
+
+.home-container {
+    height: 100vh;
+    width: 100%;
+    /* background-color: blue; */
+    display: flex;
+     /* margin-top: 3rem; */
+     /* padding-left: 2rem; */
+     padding-top: 2rem;
+   
+    
+}
+*::-webkit-scrollbar{
+    display: none;
+    
+}
+
+.home-container-1 {
+    height: 100%;
+    width: 50%;
+    background-color: rgb(255, 255, 255);
+    padding-left: 1rem;
+}
+
+.home-container-2 {
+    height: auto;
+    width: 50%;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.home-container-profile-img {
+    height: 500px;
+    width: 70%;
+    border-radius: 1rem;
+    box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.651);
+    background-image: url("../../assets/shahinimg.png");
+    border-radius: 100%;
+    background-size: cover;
+    background-position: center;
+    
+}
+
+.home-container-1-name h1 {
+    /* size: 100px; */
+    font-size: 55px;
+}
+
+.home-container-1-name p {
+    font-weight: 500;
+    font-size: 20px;
+}
+
+.home-container-1-name button {
+    height: 40px;
+    width: 20%;
+    /* background: linear-gradient(135deg, #a64bf4, #6a00f4); */
+    color: #000000;
+    font-weight: bold;
+    font-size: 20px;
+    border: 1px solid violet;
+    border-radius: 5px;
+    padding: 5px;
+    cursor: pointer;
+    background: none;       
+
+}
+.home-container-1-name button:hover{
+    background-color: #a64bf4;
+    color: white;
+    transition: .8s;
+    transform: translateY(-5px);
+}
+.home-container-1-name{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* align-items: center; */
+    margin: 2rem;
+    margin-top: 8rem;
+}
+.home-about-section{
+    /* margin: 2rem; */
+    width: 100%;
+    /* background-color: blue; */
+    display: flex;
+    justify-content: center;
+}

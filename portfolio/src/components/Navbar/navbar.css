@@ -1,0 +1,123 @@
+/* General Navbar Styling */
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    /* width: 100vw; */
+}
+
+.home-navbar {
+    height: 3rem;
+    width: 93%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 50px;
+    background: #ffffff;
+    /* gap: 20px; */
+    position: fixed;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    z-index: 1;
+  
+  
+    
+
+
+}
+
+.navbar-three-dots {
+    display: none;
+}
+
+/* Logo Section */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #111;
+}
+
+.circle {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #a64bf4, #6a00f4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-weight: bold;
+}
+
+/* Navigation Links */
+.home-nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.home-nav-links li a {
+    text-decoration: none;
+    font-size: 16px;
+    color: #111;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+/* Active Link */
+.home-nav-links li a.active {
+    /* background: linear-gradient(135deg, #a64bf4, #6a00f4);
+     */
+    border: 1px solid violet;
+    color: #000000;
+    font-weight: bold;
+}
+
+.home-nav-links li a.active:hover {
+    background-color: #a64bf4;
+    color: white;
+    /* transform: translateY(-5px); */
+    transition: .8s;
+    
+}
+
+/* Contact Button */
+.home-nav-links li a.contact-btn {
+    /* background: linear-gradient(135deg, #a64bf4, #6a00f4); */
+    border: 1px solid violet;
+    color: #000000;
+    font-weight: bold;
+}
+
+.home-nav-links li a.contact-btn {
+    transition: .8s;
+}
+
+.home-nav-links li a.contact-btn:hover {
+    background-color: #a64bf4;
+    color: white;
+
+
+}
+
+.home-nav-links li a.contact-btn {
+    transition: .8s;
+    transform: translateY(-5px);
+}
+
+
+@media(max-width:480px) {
+    .home-nav-links {
+        display: none;
+    }
+
+    .navbar-three-dots {
+        display: flex;
+    }
+}
